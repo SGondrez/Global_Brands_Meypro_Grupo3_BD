@@ -1,6 +1,6 @@
 
 -- EJECUTAR SOLO DESPUES DE CREAR LAS 15 TABLAS .
--- Conexion: GLOBAL_BRANDS_DB (propietario de las tablas).
+-- Conexion: GLOBAL_BRANDS_PROYECTO (propietario de las tablas).
 
 -- GERENCIA: consulta de todas las areas
 GRANT SELECT ON CLIENTE TO ROL_GB_GERENCIA;
